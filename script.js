@@ -241,7 +241,9 @@ function startQuiz() {
   showView("quiz-view", "question-title");
 }
 
-document.getElementById("start-button").addEventListener("click", startQuiz);
+document.querySelectorAll(".start-quiz-button").forEach(button => {
+  button.addEventListener("click", startQuiz);
+});
 document.getElementById("restart-button").addEventListener("click", startQuiz);
 document.getElementById("save-button").addEventListener("click", () => {
   confirmation.hidden = false;

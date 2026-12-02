@@ -40,7 +40,11 @@
         </span>
         <span>HomeBrew<span class="brand-dot">.</span></span>
       </a>
-      <span class="demo-badge"><span class="status-dot"></span>Interaktive Kaffeefinder-Demo</span>
+      <nav class="primary-nav" aria-label="Hauptnavigation">
+        <a href="#kaffees">Unsere Kaffees</a>
+        <a href="#anspruch">Unser Anspruch</a>
+      </nav>
+      <button id="header-start-button" class="header-cta start-quiz-button">Kaffee finden <span aria-hidden="true">→</span></button>
     </header>
 
     <main id="main-content">
@@ -49,7 +53,7 @@
           <p class="eyebrow"><span class="tiny-line"></span> DEIN GESCHMACK. DEIN KAFFEE.</p>
           <h1 id="hero-title">Welcher Kaffee<br>passt <span class="highlight">zu dir?</span></h1>
           <p class="hero-description">Mach den HomeBrew Kaffeefinder in 30 Sekunden und finde die perfekte Bohne für deine Zubereitung zuhause – ganz ohne Fachchinesisch.</p>
-          <button id="start-button" class="button button-primary">Kaffeefinder starten <span aria-hidden="true">→</span></button>
+          <button id="start-button" class="button button-primary start-quiz-button">Kaffeefinder starten <span aria-hidden="true">→</span></button>
           <p class="cta-caption">4 kurze Fragen. Dein ganz persönliches Match.</p>
           <ul class="feature-pills" aria-label="Deine Vorteile">
             <li><svg aria-hidden="true"><use href="#icon-check"/></svg>Einsteiger &amp; Home-Baristas</li>
@@ -92,6 +96,52 @@
           <span class="art-bottom-label">DEIN WEG ZU BESSEREM KAFFEE.</span>
         </div>
         <div class="landing-bottom"><span>Guter Kaffee muss nicht kompliziert sein.</span><span>Nur gut zu dir passen. <svg aria-hidden="true"><use href="#icon-bean"/></svg></span></div>
+
+        <section id="kaffees" class="coffee-collection" aria-labelledby="collection-title">
+          <div class="collection-heading">
+            <div>
+              <p class="eyebrow">GUTER GESCHMACK FÄNGT HIER AN</p>
+              <h2 id="collection-title">Finde deinen <span class="highlight">Lieblingskaffee.</span></h2>
+            </div>
+            <p>Ein kleiner Vorgeschmack auf unsere Röstungen – und auf die Bohne, die zu deinem Alltag passt.</p>
+          </div>
+          <div class="coffee-grid">
+            <article class="coffee-card">
+              <div class="coffee-card-art roast-art roast-art-light" aria-hidden="true">
+                <span class="roast-number">01 / SANFT</span>
+                <div class="roast-bag"><span class="bag-logo">HomeBrew.</span><svg><use href="#icon-bean"/></svg><strong>Daily<br>Balance</strong><small>GUTER KAFFEE FÜR JEDEN TAG</small></div>
+                <span class="roast-stamp">DEIN<br>MORGEN</span>
+              </div>
+              <div class="coffee-card-copy"><span class="roast-type">MILD &amp; AUSGEWOGEN</span><h3>Daily Balance</h3><p>Haselnuss · Milchschokolade · Karamell</p></div>
+            </article>
+            <article class="coffee-card">
+              <div class="coffee-card-art roast-art roast-art-dark" aria-hidden="true">
+                <span class="roast-number">02 / KRÄFTIG</span>
+                <div class="roast-bag"><span class="bag-logo">HomeBrew.</span><svg><use href="#icon-bean"/></svg><strong>Espresso<br>No. 1</strong><small>VOLLER CHARAKTER, RUNDER GENUSS</small></div>
+                <span class="roast-stamp">KLEINE<br>PAUSE</span>
+              </div>
+              <div class="coffee-card-copy"><span class="roast-type">KRÄFTIG &amp; SCHOKOLADIG</span><h3>Espresso No. 1</h3><p>Zartbitterschokolade · Mandel · brauner Zucker</p></div>
+            </article>
+            <article class="coffee-card">
+              <div class="coffee-card-art roast-art roast-art-berry" aria-hidden="true">
+                <span class="roast-number">03 / FRUCHTIG</span>
+                <div class="roast-bag"><span class="bag-logo">HomeBrew.</span><svg><use href="#icon-bean"/></svg><strong>Nordic<br>Berry</strong><small>FRISCH, LEBENDIG, ANDERS</small></div>
+                <span class="roast-stamp">NEUE<br>NOTE</span>
+              </div>
+              <div class="coffee-card-copy"><span class="roast-type">FRUCHTIG &amp; MODERN</span><h3>Nordic Berry</h3><p>Blaubeere · rote Traube · Kakao</p></div>
+            </article>
+          </div>
+          <div class="collection-action"><span>Du bist dir noch nicht sicher? Dein Geschmack weist dir den Weg.</span><button class="text-button start-quiz-button">Passende Bohne finden <span aria-hidden="true">→</span></button></div>
+        </section>
+
+        <section id="anspruch" class="promise-section" aria-label="Was den HomeBrew Kaffeefinder ausmacht">
+          <div class="promise-intro"><span class="promise-bean"><svg aria-hidden="true"><use href="#icon-bean"/></svg></span><div><p class="eyebrow">KAFFEE, WIE ER ZU DIR PASST</p><h2>Weniger suchen.<br><span class="highlight">Mehr genießen.</span></h2></div></div>
+          <div class="promise-points">
+            <div><span>01</span><h3>Dein Geschmack zuerst</h3><p>Deine Vorlieben stehen im Mittelpunkt – nicht komplizierte Fachbegriffe.</p></div>
+            <div><span>02</span><h3>Passend zu deiner Zubereitung</h3><p>Ob Filter, Vollautomat oder Siebträger: dein Setup zählt.</p></div>
+            <div><span>03</span><h3>Einfach zuhause genießen</h3><p>Eine Empfehlung, die sich gut in deinen Alltag einfügt.</p></div>
+          </div>
+        </section>
       </section>
 
       <section id="quiz-view" class="view flow-view" aria-labelledby="question-title" hidden>
