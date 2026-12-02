@@ -10,8 +10,9 @@ keine Installation und kein Build erforderlich.
 Google Fonts (Poppins und Inter) nötig; ohne Verbindung greifen lokale
 Sans-Serif-Schriften. Die Kaffee-Illustration ist direkt eingebettet.
 
-Das eigene Logo als `logo.jpeg` neben `index.html` ablegen. Ohne Bild bleibt
-die HomeBrew.-Wortmarke mit dem Bohnen-Symbol sichtbar.
+Das HomeBrew-Logo ist als `logo.jpeg` neben `index.html` eingebunden und kann
+dort ausgetauscht werden. Ohne Bild bleibt die HomeBrew.-Wortmarke mit dem
+Bohnen-Symbol sichtbar.
 
 ## Aufbau
 
